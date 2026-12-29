@@ -1,0 +1,25 @@
+# Optional Collabora Online (LibreOffice in the browser) container for full WYSIWYG
+# document editing inside Fauxtograph. Bound to loopback (127.0.0.1:9980) only.
+#
+# Start:  docker compose up -d office
+# Stop:   docker compose down
+name: fauxtograph
+services:
+  office:
+    image: collabora/code:26.04.7.1.1
+    network_mode: host
+    cap_add: [MKNOD, SYS_ADMIN]
+    environment:
+      server_name: ${OFFICE_SERVER_NAME:-localhost:4200}
+      aliasgroup1: ${WOPI_ALIAS_GROUP:-http://127.0.0.1:4200}
+      dictionaries: en_US en_GB
+      extra_params: >-
+        --o:net.listen=loopback --o:net.proto=IPv4
+        --o:ssl.enable=false --o:ssl.termination=false
+        --o:storage.wopi.alias_groups[@mode]=groups
+        --o:home_mode.enable=true --o:welcome.onboarding.enable=false
+        --o:fetch_update_check=0 --o:allow_update_popup=false
+        --o:admin_console.enable=false --o:zotero.enable=false
+        --o:security.enable_macros_execution=false
+        --o:document_signing.enable=false
+        --o:logging.level=warning --o:logging.level_startup=warning

@@ -1,0 +1,71 @@
+[
+  {
+    "id": "mutual-nda",
+    "name": "Mutual Non-Disclosure Agreement",
+    "description": "Standard two-party mutual confidentiality agreement with editable clauses and live field bindings.",
+    "file": "mutual-nda.fodt",
+    "defaultTitle": "Mutual Non-Disclosure Agreement",
+    "fields": [
+      { "key": "EFFECTIVE_DATE", "label": "Effective Date", "type": "date", "defaultValue": "{{TODAY}}" },
+      { "key": "PARTY_A_NAME", "label": "Party A Name", "type": "text", "defaultValue": "Northwind Studio LLC" },
+      { "key": "PARTY_A_ADDRESS", "label": "Party A Address", "type": "text", "defaultValue": "100 Harbor Way, Portland, OR" },
+      { "key": "PARTY_B_NAME", "label": "Party B Name", "type": "text", "defaultValue": "Cascade Systems Inc." },
+      { "key": "PARTY_B_ADDRESS", "label": "Party B Address", "type": "text", "defaultValue": "450 Pine Street, Seattle, WA" },
+      { "key": "PURPOSE", "label": "Evaluated Purpose", "type": "text", "defaultValue": "evaluating a potential software integration partnership", "wide": true },
+      { "key": "TERM_YEARS", "label": "Term (Years)", "type": "text", "defaultValue": "3" },
+      { "key": "GOVERNING_LAW", "label": "Governing Law", "type": "text", "defaultValue": "the State of Oregon" }
+    ]
+  },
+  {
+    "id": "services-agreement",
+    "name": "Independent Services Agreement",
+    "description": "Consulting or contractor statement of work covering scope, dates, fees, IP ownership, and payment terms.",
+    "file": "services-agreement.fodt",
+    "defaultTitle": "Independent Services Agreement",
+    "fields": [
+      { "key": "EFFECTIVE_DATE", "label": "Effective Date", "type": "date", "defaultValue": "{{TODAY}}" },
+      { "key": "CLIENT_NAME", "label": "Client Name", "type": "text", "defaultValue": "Acme Digital Corp." },
+      { "key": "CLIENT_ADDRESS", "label": "Client Address", "type": "text", "defaultValue": "220 Market St, San Francisco, CA" },
+      { "key": "PROVIDER_NAME", "label": "Service Provider", "type": "text", "defaultValue": "Taylor Morgan Consulting" },
+      { "key": "PROVIDER_ADDRESS", "label": "Provider Address", "type": "text", "defaultValue": "742 Evergreen Terrace, Austin, TX" },
+      { "key": "SCOPE_OF_WORK", "label": "Scope of Work", "type": "text", "defaultValue": "architecture review, API implementation, and technical documentation", "wide": true },
+      { "key": "START_DATE", "label": "Start Date", "type": "date", "defaultValue": "{{TODAY}}" },
+      { "key": "END_DATE", "label": "End Date", "type": "date", "defaultValue": "{{PLUS_90_DAYS}}" },
+      { "key": "FEE_AMOUNT", "label": "Fee Amount", "type": "text", "defaultValue": "$18,500 USD" },
+      { "key": "PAYMENT_TERMS", "label": "Payment Terms", "type": "text", "defaultValue": "Net 30 upon milestone acceptance" },
+      { "key": "GOVERNING_LAW", "label": "Governing Law", "type": "text", "defaultValue": "the State of Delaware" }
+    ]
+  },
+  {
+    "id": "employment-agreement",
+    "name": "Employment Offer & Agreement",
+    "description": "General employment offer letter with role, department, start date, compensation, and workplace terms.",
+    "file": "employment-agreement.fodt",
+    "defaultTitle": "Employment Offer & Agreement",
+    "fields": [
+      { "key": "EMPLOYER_NAME", "label": "Employer Name", "type": "text", "defaultValue": "Helios Labs Inc." },
+      { "key": "EMPLOYER_ADDRESS", "label": "Employer Address", "type": "text", "defaultValue": "88 Foundry Ave, Boston, MA" },
+      { "key": "EMPLOYEE_NAME", "label": "Employee Name", "type": "text", "defaultValue": "Jordan Rivera" },
+      { "key": "EMPLOYEE_EMAIL", "label": "Employee Email", "type": "text", "defaultValue": "jordan.rivera@example.com" },
+      { "key": "JOB_TITLE", "label": "Job Title", "type": "text", "defaultValue": "Senior Software Engineer" },
+      { "key": "DEPARTMENT", "label": "Department", "type": "text", "defaultValue": "Platform Engineering" },
+      { "key": "MANAGER_NAME", "label": "Reporting Manager", "type": "text", "defaultValue": "Alex Chen" },
+      { "key": "START_DATE", "label": "Start Date", "type": "date", "defaultValue": "{{TODAY}}" },
+      { "key": "WORK_LOCATION", "label": "Work Location", "type": "text", "defaultValue": "Hybrid — Boston, MA" },
+      { "key": "COMPENSATION", "label": "Base Compensation", "type": "text", "defaultValue": "$155,000 per year" }
+    ]
+  },
+  {
+    "id": "blank",
+    "name": "Blank Custom Document",
+    "description": "Minimal starter OpenDocument page ready for free-form editing in Collabora Online.",
+    "file": "blank.fodt",
+    "defaultTitle": "Untitled Document",
+    "fields": [
+      { "key": "DOCUMENT_TITLE", "label": "Document Title", "type": "text", "defaultValue": "Memorandum of Understanding", "wide": true },
+      { "key": "DATE", "label": "Date", "type": "date", "defaultValue": "{{TODAY}}" },
+      { "key": "AUTHOR", "label": "Prepared By", "type": "text", "defaultValue": "Operations Team" },
+      { "key": "SUMMARY", "label": "Opening Summary", "type": "text", "defaultValue": "This document records the mutual understanding reached between the undersigned parties.", "wide": true }
+    ]
+  }
+]
